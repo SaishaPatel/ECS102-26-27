@@ -27,7 +27,7 @@ public class MarketMonitor {
             tickChange=price-currentPrice;
             if (price >highestPrice) {
                 highestPrice = price;
-            } else {
+            } if (price<lowestPrice) {
                 lowestPrice=price;
             }
         }
