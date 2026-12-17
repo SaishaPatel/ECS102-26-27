@@ -44,5 +44,13 @@ public class SocialMedia {
     public static void main(String[] args) {
         SocialMedia s1 = new SocialMedia("sample1.txt");
         System.out.println(s1.postsWithLength(25));
+        System.out.println(s1.postsWithHashtag("#Java"));
+
+        SocialMedia s2 = new SocialMedia("sample2.txt");
+        System.out.println(s2.postsWithLength(80));
+        System.out.println(s2.postsWithHashtag("#Marvel"));
+        System.out.println(s2.postsWithHashtag("EndgameHype"));
+        
+
     }
 }
